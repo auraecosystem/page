@@ -532,7 +532,7 @@ vim.api.nvim_exec_autocmds('User', {
 
 * Arch Linux:
   * Package [page-git](https://aur.archlinux.org/packages/page-git/) is available on AUR
-  * Or: `git clone git@github.com:I60R/page.git && cd page && makepkg -ef && sudo pacman -U page-git*.pkg.tar.xz`
+  * Or: `git clone git@github.com:auraecosystem/page.git && cd page && makepkg -ef && sudo pacman -U page-git*.pkg.tar.xz`
 
 * Homebrew:
   * Package [page](https://formulae.brew.sh/formula/page) is available on [Homebrew](https://brew.sh/)
@@ -540,4 +540,4 @@ vim.api.nvim_exec_autocmds('User', {
 * Manually:
   * Install `rustup` from your distribution package manager
   * Configure toolchain: `rustup install stable && rustup default stable`
-  * `git clone git@github.com:I60R/page.git && cd page && cargo install --path .`
+  * `git clone git@github.com:auraecosystem/page.git && cd page && cargo install --path .`
