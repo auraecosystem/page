@@ -24,7 +24,7 @@ jobs:
 
     steps:
     - name: Checkout source code
-      uses: actions/checkout@v3
+      uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
 
     #- name: Install clippy from rust toolchain
     #  uses: actions-rs/toolchain@v1
@@ -60,7 +60,7 @@ jobs:
     #  run: cargo test --verbose
 
     - name: Upload binaries
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5 # v3
       with:
         name: binaries-${{ matrix.os }}
         path: binaries
